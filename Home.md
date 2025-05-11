@@ -30,10 +30,10 @@ The system is built using a **monorepo-based microservice architecture**, with d
 
 | Section                                                 | Description                                                      |
 | ------------------------------------------------------- | ---------------------------------------------------------------- |
-| [1. Requirements](./Requirements.md)                    | Functional and non-functional requirements specification         |
-| [2. Use Case Model](./Use-Cases.md)                     | Use case diagrams and textual descriptions                       |
-| [3. Analysis Model](./Analysis-Model.md)                | Analysis Model                                                   |
-| [4. Design Model](./Design-Model.md)                    | Design Model                                                     |
+| [1. Requirements](./Requirements)                       | Functional and non-functional requirements specification         |
+| [2. Use Case Model](./Use-Cases)                        | Use case diagrams and textual descriptions                       |
+| [3. Analysis Model](./Analysis-Model)                   | Analysis Model                                                   |
+| [4. Design Model](./Design-Model)                       | Design Model                                                     |
 | [5. Transition from Analysis to Design](./Architecture) | Trasition from Analysis to Design                                |
 | [6. 4+1 View](./Design-Model)                           | 4+1 View                                                         |
 | [7. Deployment](./Deployment)                           | DigitalOcean setup, CI/CD configuration, and runtime environment |
