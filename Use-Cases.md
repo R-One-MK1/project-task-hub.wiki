@@ -1,5 +1,3 @@
-# Use Case Index – TaskHub System
-
 This document lists the core use cases for the TaskHub application, modeled using Object-Oriented Analysis and Design (OOAD) principles. Each use case is identified by a unique code following the format `TH-UC-00x`.
 
 ## Use Case Table
