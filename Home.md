@@ -1,5 +1,3 @@
-# Welcome to TaskHub Architecture Wiki
-
 ## Introduction
 
 **TaskHub** is a scalable, secure, and modular note-taking and labeling system inspired by Google Keep. It is designed and implemented as a practical case study in **Object-Oriented Analysis and Design (OOAD)**. This project forms part of an academic exploration into the disciplines of software architecture, cloud-native systems, and platform engineering, aligned with the learning objectives of:
