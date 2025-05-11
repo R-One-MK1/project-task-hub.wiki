@@ -17,6 +17,8 @@ This document lists the core use cases for the TaskHub application, modeled usin
 | TH-UC-009       | Assign Label to Note   | User      | A user assigns one or more existing labels to a note.                    | Not Started |
 | TH-UC-010       | View Notes by Label    | User      | A user filters and views notes associated with a specific label.         | Not Started |
 
+![](./img/usecase.png)
+
 ## Notes
 
 - The system currently supports individual user ownership of notes. Collaboration features are out of scope for the MVP.
