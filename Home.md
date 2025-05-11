@@ -28,15 +28,15 @@ The system is built using a **monorepo-based microservice architecture**, with d
 
 ## Wiki Structure
 
-| Section                                                           | Description                                                      |
-| ----------------------------------------------------------------- | ---------------------------------------------------------------- |
-| [1. Requirements](./Requirements)                                 | Functional and non-functional requirements specification         |
-| [2. Use Case Model](./Use-Cases)                                  | Use case diagrams and textual descriptions                       |
-| [3. Analysis Model](./Analysis-Model)                             | Analysis Model                                                   |
-| [4. Design Model](./Design-Model)                                 | Design Model                                                     |
-| [5. Transition from Analysis to Design](./Transition-from-A-to-D) | Trasition from Analysis to Design                                |
-| [6. 4+1 View](./4+1-View)                                         | 4+1 View                                                         |
-| [7. Deployment](./Deployment)                                     | DigitalOcean setup, CI/CD configuration, and runtime environment |
-| [8. Evaluation](./Evaluation)                                     | Summary of design decisions, trade-offs, and final assessment    |
+| Section                                                                       | Description                                                      |
+| ----------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| [1. Requirements](./Requirements)                                             | Functional and non-functional requirements specification         |
+| [2. Use Case Model](./Use-Cases)                                              | Use case diagrams and textual descriptions                       |
+| [3. Analysis Model](./Analysis-Model)                                         | Analysis Model                                                   |
+| [4. Design Model](./Design-Model)                                             | Design Model                                                     |
+| [5. Transition from Analysis to Design](./Transition-from-Analysis-to-Design) | Trasition from Analysis to Design                                |
+| [6. 4+1 View](./4 + 1 - View - Model)                                         | 4+1 View                                                         |
+| [7. Deployment](./Deployment)                                                 | DigitalOcean setup, CI/CD configuration, and runtime environment |
+| [8. Evaluation](./Evaluation)                                                 | Summary of design decisions, trade-offs, and final assessment    |
 
 This system is not intended to be a production-grade clone of Google Keep. Instead, it serves as a deliberate academic implementation emphasizing structured design, traceability, and best practices in modern software engineering.
