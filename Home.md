@@ -31,9 +31,9 @@ The system is built using a **monorepo-based microservice architecture**, with d
 | Section                                        | Description                                                      |
 | ---------------------------------------------- | ---------------------------------------------------------------- |
 | [1. Requirements](./Requirements)           | Functional and non-functional requirements specification         |
-| [2. Use Case Model](./Use-Cases.md)            | Use case diagrams and textual descriptions                       |
-| [3. Analysis Model](./Class-Diagram.md)        | Class diagrams and domain model breakdown                        |
-| [4. Sequence Diagrams](./Sequence-Diagrams.md) | System interaction modeling using UML                            |
+| [2. Use Case Model](./Use-Cases)            | Use case diagrams and textual descriptions                       |
+| [3. Analysis Model](./Class-Diagram)        | Class diagrams and domain model breakdown                        |
+| [4. Sequence Diagrams](./Sequence-Diagrams) | System interaction modeling using UML                            |
 | [5. Architecture](./Architecture)              | System-level architecture, patterns, and technology choices      |
 | [6. Design and Code Mapping](./Design-Model)   | How OOAD models are mapped to services and implementation        |
 | [7. Deployment](./Deployment)                  | DigitalOcean setup, CI/CD configuration, and runtime environment |
